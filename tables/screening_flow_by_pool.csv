@@ -1,7 +1,7 @@
 assignment_pool,assigned,coded,excluded,exclusion_rate_pct
-grup FÜD,199,138,61,30.7
-grup_BE,199,127,72,36.2
-grup_EAA,199,142,57,28.6
-grup_FÖ,195,125,70,35.9
-grup_SA,272,188,84,30.9
-grup_İG,199,121,78,39.2
+pool_C,199,138,61,30.7
+pool_A,199,127,72,36.2
+pool_B,199,142,57,28.6
+pool_D,195,125,70,35.9
+pool_F,272,188,84,30.9
+pool_E,199,121,78,39.2

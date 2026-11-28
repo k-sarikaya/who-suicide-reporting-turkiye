@@ -13,7 +13,7 @@ partition's own orientation and logging every decision.
 Inputs (read-only)
 ------------------
   coders/coder_*.xlsx    per-coder partitions (24-column codebook schema)
-  coders/pool_grup_SA.xlsx  assignment pool carrying url / full_text / published_at
+  coders/pool_pool_F.xlsx  assignment pool carrying url / full_text / published_at
   master.xlsx            previously merged workbook, used only to recover rows whose
                          coder is not identified by any supplied partition
 
