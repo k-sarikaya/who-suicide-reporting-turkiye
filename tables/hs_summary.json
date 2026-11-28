@@ -1,0 +1,27 @@
+{
+  "n_analysed": 797,
+  "records_without_relationship_code": 5,
+  "groups": {
+    "other_hs": 176,
+    "partner_hs": 300,
+    "single": 321
+  },
+  "partner_hs_male_share_of_known_sex": 0.983,
+  "items_tested": 15,
+  "reliable_items": 10,
+  "reliable_items_significant_after_holm": 4,
+  "significant_items": [
+    "H1_Yontem",
+    "H4_Lokasyon_Detayi",
+    "H7_Romantizasyon",
+    "H9_Intihar_Notu"
+  ],
+  "primary_contrast": "any homicide-suicide vs single suicide",
+  "partner_vs_other_hs_min_p_reliable_items": 0.1234,
+  "adjustment": [
+    "outlet",
+    "publication_year",
+    "celebrity"
+  ],
+  "multiple_testing": "Holm, within reliability block"
+}

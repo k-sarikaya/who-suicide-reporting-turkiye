@@ -1,0 +1,4 @@
+model,n_articles,n_items,n_rules,max_lift,primary_rules_reproduced
+primary,801,10,1,1.06,
+sens_all,801,15,3457,1.798,1/1
+sens_fidelity,535,15,6686,2.333,0/1

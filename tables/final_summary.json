@@ -1,0 +1,17 @@
+{
+  "records_before_window_filter": 843,
+  "records_dropped_outside_window": 41,
+  "records_final": 802,
+  "analysis_window": "2023-01-01 .. 2025-12-31",
+  "validation_subsample_in_window": 136,
+  "validation_not_codable_by_reference": 5,
+  "items_ac1_at_least_0_70": 10,
+  "items_corrected": [
+    "H5_Gorsel",
+    "H10_Kimlik_Ifsasi"
+  ],
+  "h6_retained_with_label": {
+    "gwet_ac1": 0.074,
+    "note": "retained in the analysis by author decision; reported with its reliability coefficient and excluded from the primary association-rule model, which is repeated with it as a sensitivity analysis"
+  }
+}

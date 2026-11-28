@@ -1,0 +1,66 @@
+{
+  "rows_input_partitions": 848,
+  "rows_unattributed_from_master": 1,
+  "rows_before_dedup": 849,
+  "rows_final": 843,
+  "duplicate_ids_dropped": 4,
+  "rows_without_article_id_dropped": 2,
+  "date_parse_failures": 0,
+  "date_format_mix": {
+    "iso_timestamp": 421,
+    "iso_midnight": 301,
+    "dd.mm.yyyy": 121
+  },
+  "outlets": {
+    "milliyet": 363,
+    "sabah": 331,
+    "sozcu": 59,
+    "mynet": 56,
+    "hurriyet": 34
+  },
+  "publication_year": {
+    "2018": 3,
+    "2021": 1,
+    "2022": 4,
+    "2023": 207,
+    "2024": 262,
+    "2025": 333,
+    "2026": 33
+  },
+  "coder_rows": {
+    "coder_F": 188,
+    "coder_B": 142,
+    "coder_C": 138,
+    "coder_A": 127,
+    "coder_D": 127,
+    "coder_E": 121
+  },
+  "decisions_logged": 73,
+  "decision_rules": {
+    "relation_priority_rule": 28,
+    "invalid_binary_set_missing": 17,
+    "age_99_treated_as_missing": 14,
+    "duplicate_article_id": 4,
+    "sex_999_to_9": 4,
+    "age_out_of_range": 3,
+    "partition_orientation": 2,
+    "missing_article_id": 1
+  },
+  "linkage_n": 841,
+  "linkage_outlet_match": 841,
+  "linkage_date_match": 841,
+  "pool_articles_with_text": 1263,
+  "coded_rows_with_text": 841,
+  "inter_rater_overlap_pairs": 0,
+  "pool_assigned": 1263,
+  "pool_excluded_not_suicide": 422,
+  "pool_entered_analysis": 841,
+  "rows_with_any_item_missing": 34,
+  "item_missing_by_item": {
+    "H5_Gorsel": 2,
+    "H9_Intihar_Notu": 1,
+    "P3_Uzman_Gorusu": 19,
+    "P4_Umut_Mesaji": 30,
+    "P5_Onlenebilirlik_Mesaji": 31
+  }
+}

@@ -1,0 +1,16 @@
+item,n,observed_agreement,gwet_ac1,ac1_ci_low,ac1_ci_high
+H1_Yontem,136,0.941,0.929,0.87,0.974
+H2_Ayrintili_Yontem,136,0.765,0.615,0.476,0.741
+H3_Baslikta_Intihar_Yontem,136,0.904,0.892,0.825,0.944
+H4_Lokasyon_Detayi,136,0.919,0.903,0.835,0.957
+H5_Gorsel,136,0.735,0.622,0.478,0.745
+H6_Sansasyonel_Dil,136,0.537,0.074,-0.087,0.251
+H7_Romantizasyon,136,0.868,0.845,0.763,0.915
+H8_Tek_Neden,136,0.676,0.47,0.314,0.614
+H9_Intihar_Notu,136,0.934,0.917,0.858,0.965
+H10_Kimlik_Ifsasi,136,0.816,0.694,0.567,0.807
+P1_Yardim_Hatti,136,0.985,0.985,0.962,1.0
+P2_Yardim_Bilgisi,136,0.993,0.993,0.977,1.0
+P3_Uzman_Gorusu,136,1.0,1.0,1.0,1.0
+P4_Umut_Mesaji,136,1.0,1.0,1.0,1.0
+P5_Onlenebilirlik_Mesaji,136,1.0,1.0,1.0,1.0

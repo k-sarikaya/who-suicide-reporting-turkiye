@@ -1,0 +1,4 @@
+group,n,share_of_corpus,male,female,sex_unknown,male_share_of_known,age_median,age_known_n,celebrity,year_2023,year_2024,year_2025
+partner_hs,300,0.376,293,5,2,0.983,38.0,166,4,80,110,110
+other_hs,176,0.221,164,11,1,0.937,37.0,95,2,44,52,80
+single,321,0.403,208,91,22,0.696,33.0,171,60,80,100,141

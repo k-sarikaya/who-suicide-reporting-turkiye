@@ -1,0 +1,8 @@
+coder,file,rows,transposed_in_source,date_share_in_tarih_column,date_share_in_site_column,missing_article_id
+coder_A,coder_coder_A.xlsx,127,False,1.0,0.0,0
+coder_B,coder_coder_B.xlsx,142,False,1.0,0.0,0
+coder_C,coder_coder_C.xlsx,138,False,1.0,0.0,0
+coder_D,coder_coder_D.xlsx,128,True,0.0,1.0,1
+coder_E,coder_coder_E.xlsx,125,False,1.0,0.0,0
+coder_F,coder_coder_F.xlsx,188,True,0.0,1.0,0
+unattributed,master.xlsx,1,,,,1

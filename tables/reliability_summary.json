@@ -1,0 +1,18 @@
+{
+  "sample_drawn": 150,
+  "returned": 150,
+  "excluded_by_independent_coder": 5,
+  "excluded_ids": [
+    31,
+    689,
+    751,
+    1362,
+    1651
+  ],
+  "analysed": 145,
+  "items": 15,
+  "cells_compared": 2175,
+  "mean_observed_agreement": 0.871,
+  "items_ac1_at_least_0_70": 10,
+  "items_kappa_at_least_0_70": 0
+}

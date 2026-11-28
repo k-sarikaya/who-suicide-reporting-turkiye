@@ -1,0 +1,30 @@
+{
+  "thresholds": {
+    "support": 0.05,
+    "confidence": 0.6,
+    "lift": 1.05
+  },
+  "ac1_threshold": 0.7,
+  "items_in_primary": [
+    "H1_Yontem",
+    "H3_Baslikta_Intihar_Yontem",
+    "H4_Lokasyon_Detayi",
+    "H7_Romantizasyon",
+    "H9_Intihar_Notu",
+    "P1_Yardim_Hatti",
+    "P2_Yardim_Bilgisi",
+    "P3_Uzman_Gorusu",
+    "P4_Umut_Mesaji",
+    "P5_Onlenebilirlik_Mesaji"
+  ],
+  "items_excluded_from_primary": {
+    "H2_Ayrintili_Yontem": 0.615,
+    "H5_Gorsel": 0.622,
+    "H6_Sansasyonel_Dil": 0.074,
+    "H8_Tek_Neden": 0.47,
+    "H10_Kimlik_Ifsasi": 0.694
+  },
+  "n_rules_primary": 1,
+  "n_rules_stable": 0,
+  "bootstrap_iterations": 1000
+}

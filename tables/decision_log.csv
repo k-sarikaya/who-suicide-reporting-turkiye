@@ -1,0 +1,74 @@
+article_id,field,old_value,new_value,rule,note
+,Tarih/Haber_Sitesi,transposed,corrected,partition_orientation,coder_D: columns swapped in source file
+,Tarih/Haber_Sitesi,transposed,corrected,partition_orientation,coder_F: columns swapped in source file
+1436.0,row,duplicate,dropped,duplicate_article_id,
+2104.0,row,duplicate,dropped,duplicate_article_id,
+1759.0,row,duplicate,dropped,duplicate_article_id,
+2366.0,row,duplicate,dropped,duplicate_article_id,
+,ID,missing,dropped,missing_article_id,2 row(s)
+998.0,cinsiyet,999,9,sex_999_to_9,out-of-range typo for 'unspecified'
+2365.0,cinsiyet,999,9,sex_999_to_9,out-of-range typo for 'unspecified'
+684.0,cinsiyet,999,9,sex_999_to_9,out-of-range typo for 'unspecified'
+1580.0,cinsiyet,999,9,sex_999_to_9,out-of-range typo for 'unspecified'
+949.0,yaş,0,,age_out_of_range,
+396.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+422.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+1595.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+522.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+162.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+870.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+571.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+2060.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+1013.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+1704.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+594.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+625.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+2235.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+1362.0,yaş,99,,age_99_treated_as_missing,second missing marker; no ages 85-98 exist in the corpus
+614.0,yaş,0,,age_out_of_range,
+985.0,yaş,0,,age_out_of_range,
+1894.0,murder_suicid,9,,invalid_binary_set_missing,requires adjudication by the coding team
+1598.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+422.0,Celebrity_0_1,4,,invalid_binary_set_missing,requires adjudication by the coding team
+199.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+522.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+676.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+1719.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+1013.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+795.0,Celebrity_0_1,3,,invalid_binary_set_missing,requires adjudication by the coding team
+594.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+625.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+799.0,Celebrity_0_1,5,,invalid_binary_set_missing,requires adjudication by the coding team
+997.0,Celebrity_0_1,5,,invalid_binary_set_missing,requires adjudication by the coding team
+719.0,Celebrity_0_1,5,,invalid_binary_set_missing,requires adjudication by the coding team
+411.0,Celebrity_0_1,2,,invalid_binary_set_missing,requires adjudication by the coding team
+205.0,ilişki_düzeyi,1  3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+547.0,ilişki_düzeyi,1  3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+1000.0,ilişki_düzeyi,1 3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+1290.0,ilişki_düzeyi,1  2,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+720.0,ilişki_düzeyi,1  3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+2192.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+2015.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+572.0,ilişki_düzeyi,2.4,2,relation_priority_rule,codebook V2 priority applied to multi-victim code
+2468.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+2397.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+1881.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+214.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+948.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+1219.0,ilişki_düzeyi,1.5,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+109.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+577.0,ilişki_düzeyi,1.4,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+1859.0,ilişki_düzeyi,1.4,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+1294.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+460.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+1213.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+448.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+668.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+2020.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+586.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+2014.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+229.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+1804.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+569.0,ilişki_düzeyi,1.3,1,relation_priority_rule,codebook V2 priority applied to multi-victim code
+684.0,H5_Gorsel,999,,invalid_binary_set_missing,
+2161.0,H5_Gorsel,999,,invalid_binary_set_missing,

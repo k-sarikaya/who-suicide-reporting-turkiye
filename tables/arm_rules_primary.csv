@@ -1,0 +1,2 @@
+model,rule,antecedents,consequents,support,confidence,lift,bootstrap_stability,stable
+primary,"H1_Yontem, H7_Romantizasyon -> H3_Baslikta_Intihar_Yontem","H1_Yontem, H7_Romantizasyon",H3_Baslikta_Intihar_Yontem,0.0612,1.0,1.0595,0.732,False

@@ -1,0 +1,71 @@
+item,coder,reference_coder,odds_ratio_vs_reference,p_value,separation,note,adjusted_for
+H1_Yontem,coder_B,coder_A,0.359,0.0648916321452038,False,,outlet + publication year
+H1_Yontem,coder_C,coder_A,0.381,0.0789938892351879,False,,outlet + publication year
+H1_Yontem,coder_D,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+H1_Yontem,coder_E,coder_A,1.143,0.8474481990966346,False,,outlet + publication year
+H1_Yontem,coder_F,coder_A,0.2,0.0018195035738147,False,,outlet + publication year
+H2_Ayrintili_Yontem,coder_B,coder_A,0.176,0.0002076745289041,False,,outlet + publication year
+H2_Ayrintili_Yontem,coder_C,coder_A,0.077,1.7266430331962636e-08,False,,outlet + publication year
+H2_Ayrintili_Yontem,coder_D,coder_A,6.162,0.0948400290518205,False,,outlet + publication year
+H2_Ayrintili_Yontem,coder_E,coder_A,0.057,4.41428377336744e-10,False,,outlet + publication year
+H2_Ayrintili_Yontem,coder_F,coder_A,0.1,3.109339898833622e-07,False,,outlet + publication year
+H3_Baslikta_Intihar_Yontem,coder_B,coder_A,0.0,0.9975541145594704,False,,outlet + publication year
+H3_Baslikta_Intihar_Yontem,coder_C,coder_A,0.0,0.9974710813906282,False,,outlet + publication year
+H3_Baslikta_Intihar_Yontem,coder_D,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+H3_Baslikta_Intihar_Yontem,coder_E,coder_A,0.0,0.9974576903001758,False,,outlet + publication year
+H3_Baslikta_Intihar_Yontem,coder_F,coder_A,0.0,0.9975641756696908,False,,outlet + publication year
+H4_Lokasyon_Detayi,coder_B,coder_A,0.253,0.0376423407081076,False,,outlet + publication year
+H4_Lokasyon_Detayi,coder_C,coder_A,0.158,0.0039112891770468,False,,outlet + publication year
+H4_Lokasyon_Detayi,coder_D,coder_A,0.702,0.6483769153559464,False,,outlet + publication year
+H4_Lokasyon_Detayi,coder_E,coder_A,0.106,0.0004138151312458,False,,outlet + publication year
+H4_Lokasyon_Detayi,coder_F,coder_A,0.125,0.000868975154757,False,,outlet + publication year
+H5_Gorsel,coder_B,coder_A,0.022,1.0833097579877388e-16,False,,outlet + publication year
+H5_Gorsel,coder_C,coder_A,0.027,3.996692049726048e-15,False,,outlet + publication year
+H5_Gorsel,coder_D,coder_A,1.191,0.7784271551009789,False,,outlet + publication year
+H5_Gorsel,coder_E,coder_A,0.301,0.0166320695569742,False,,outlet + publication year
+H5_Gorsel,coder_F,coder_A,0.258,0.0039480184616522,False,,outlet + publication year
+H6_Sansasyonel_Dil,coder_B,coder_A,0.676,0.1241854100943279,False,,outlet + publication year
+H6_Sansasyonel_Dil,coder_C,coder_A,0.435,0.0011360179914119,False,,outlet + publication year
+H6_Sansasyonel_Dil,coder_D,coder_A,3.132,0.0003261198667436,False,,outlet + publication year
+H6_Sansasyonel_Dil,coder_E,coder_A,0.362,0.0001329937299299,False,,outlet + publication year
+H6_Sansasyonel_Dil,coder_F,coder_A,0.438,0.0006056200345959,False,,outlet + publication year
+H7_Romantizasyon,coder_B,coder_A,2.271,0.3326166407829429,False,,outlet + publication year
+H7_Romantizasyon,coder_C,coder_A,3.413,0.1309061352165139,False,,outlet + publication year
+H7_Romantizasyon,coder_D,coder_A,12.553,0.0007809615216788,False,,outlet + publication year
+H7_Romantizasyon,coder_E,coder_A,1.543,0.6385473820136063,False,,outlet + publication year
+H7_Romantizasyon,coder_F,coder_A,7.385,0.0078826468964805,False,,outlet + publication year
+H8_Tek_Neden,coder_B,coder_A,2.475,0.000376862498932,False,,outlet + publication year
+H8_Tek_Neden,coder_C,coder_A,0.848,0.533536286892917,False,,outlet + publication year
+H8_Tek_Neden,coder_D,coder_A,3.098,1.8480922831378065e-05,False,,outlet + publication year
+H8_Tek_Neden,coder_E,coder_A,0.195,5.415434645714503e-06,False,,outlet + publication year
+H8_Tek_Neden,coder_F,coder_A,1.708,0.0258590885281945,False,,outlet + publication year
+H9_Intihar_Notu,coder_B,coder_A,5.225,0.0011452570876142,False,,outlet + publication year
+H9_Intihar_Notu,coder_C,coder_A,2.104,0.180733687996796,False,,outlet + publication year
+H9_Intihar_Notu,coder_D,coder_A,5.713,0.0006511686815501,False,,outlet + publication year
+H9_Intihar_Notu,coder_E,coder_A,1.451,0.5358599158414109,False,,outlet + publication year
+H9_Intihar_Notu,coder_F,coder_A,3.647,0.0105860078532602,False,,outlet + publication year
+H10_Kimlik_Ifsasi,coder_B,coder_A,0.786,0.3766283705776765,False,,outlet + publication year
+H10_Kimlik_Ifsasi,coder_C,coder_A,0.556,0.0283448133035112,False,,outlet + publication year
+H10_Kimlik_Ifsasi,coder_D,coder_A,1.702,0.0821864149258598,False,,outlet + publication year
+H10_Kimlik_Ifsasi,coder_E,coder_A,0.347,0.0001105734589421,False,,outlet + publication year
+H10_Kimlik_Ifsasi,coder_F,coder_A,0.847,0.5199257156126266,False,,outlet + publication year
+P1_Yardim_Hatti,coder_B,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P1_Yardim_Hatti,coder_C,coder_A,18.072,0.0053144481100455,False,,outlet + publication year
+P1_Yardim_Hatti,coder_D,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P1_Yardim_Hatti,coder_E,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P1_Yardim_Hatti,coder_F,coder_A,0.68,0.7865024860514102,False,,outlet + publication year
+P2_Yardim_Bilgisi,coder_B,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P2_Yardim_Bilgisi,coder_C,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P2_Yardim_Bilgisi,coder_D,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P2_Yardim_Bilgisi,coder_E,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P2_Yardim_Bilgisi,coder_F,coder_A,143906149.599,0.998571464467084,False,,outlet + publication year
+P4_Umut_Mesaji,coder_B,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P4_Umut_Mesaji,coder_C,coder_A,58037130.927,0.9982528107361828,False,,outlet + publication year
+P4_Umut_Mesaji,coder_D,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P4_Umut_Mesaji,coder_E,coder_A,76174388.215,0.9982262321888024,False,,outlet + publication year
+P4_Umut_Mesaji,coder_F,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P5_Onlenebilirlik_Mesaji,coder_B,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P5_Onlenebilirlik_Mesaji,coder_C,coder_A,293302.131,0.9750102030104572,False,,outlet + publication year
+P5_Onlenebilirlik_Mesaji,coder_D,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P5_Onlenebilirlik_Mesaji,coder_E,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year
+P5_Onlenebilirlik_Mesaji,coder_F,coder_A,,,True,this coder applied a single value to every article; the odds ratio is not estimable,outlet + publication year

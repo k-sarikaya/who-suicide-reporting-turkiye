@@ -1,0 +1,16 @@
+item,n_valid,n_positive,prevalence_team,ci_low_team,ci_high_team,gwet_ac1,reportable,estimate_used,prevalence_corrected,ci_low_corrected,ci_high_corrected
+H1_Yontem,802,747,0.9314,0.9118,0.9469,0.929,evet,team,,,
+H2_Ayrintili_Yontem,802,612,0.7631,0.7325,0.7912,0.615,hayır,team,,,
+H3_Baslikta_Intihar_Yontem,802,757,0.9439,0.9257,0.9578,0.892,evet,team,,,
+H4_Lokasyon_Detayi,802,724,0.9027,0.8803,0.9214,0.903,evet,team,,,
+H5_Gorsel,802,579,0.7219,0.6899,0.7518,0.622,hayır,corrected,0.9191,0.861,0.9542
+H6_Sansasyonel_Dil,802,452,0.5636,0.529,0.5975,0.074,hayır,team,,,
+H7_Romantizasyon,802,56,0.0698,0.0542,0.0896,0.845,evet,team,,,
+H8_Tek_Neden,802,341,0.4252,0.3914,0.4597,0.47,hayır,team,,,
+H9_Intihar_Notu,801,95,0.1186,0.098,0.1428,0.917,evet,team,,,
+H10_Kimlik_Ifsasi,802,542,0.6758,0.6426,0.7073,0.694,hayır,corrected,0.7868,0.7105,0.8472
+P1_Yardim_Hatti,802,18,0.0224,0.0142,0.0352,0.985,evet,team,,,
+P2_Yardim_Bilgisi,802,2,0.0025,0.0007,0.009,0.993,evet,team,,,
+P3_Uzman_Gorusu,802,0,0.0,0.0,0.0048,1.0,evet,team,,,
+P4_Umut_Mesaji,802,2,0.0025,0.0007,0.009,1.0,evet,team,,,
+P5_Onlenebilirlik_Mesaji,802,2,0.0025,0.0007,0.009,1.0,evet,team,,,
